@@ -19,7 +19,7 @@
             "open_issues": 30,
             "owner": "RUCAIBox",
             "repo": "LLMSurvey",
-            "stars": 12237,
+            "stars": 12235,
             "topics": [
               "chain-of-thought",
               "chatgpt",
@@ -52,7 +52,7 @@
             "open_issues": 16,
             "owner": "Mooler0410",
             "repo": "LLMsPracticalGuide",
-            "stars": 10215,
+            "stars": 10216,
             "topics": [
               "large-language-models",
               "natural-language-processing",
@@ -557,7 +557,7 @@
                 "language": null,
                 "license": "MIT",
                 "last_commit": "2026-09-03T23:13:35Z",
-                "open_issues": 12,
+                "open_issues": 13,
                 "owner": "reasoning-survey",
                 "repo": "Awesome-Reasoning-Foundation-Models",
                 "stars": 664,
@@ -703,7 +703,7 @@
                 "open_issues": 2,
                 "owner": "zjunlp",
                 "repo": "EasyEdit",
-                "stars": 2946,
+                "stars": 2948,
                 "topics": [
                   "artificial-intelligence",
                   "baichuan",
@@ -752,7 +752,7 @@
                 "open_issues": 4,
                 "owner": "teacherpeterpan",
                 "repo": "self-correction-llm-papers",
-                "stars": 574,
+                "stars": 573,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:12:01.064Z"
@@ -835,7 +835,7 @@
                 "open_issues": 18,
                 "owner": "Paitesanshi",
                 "repo": "LLM-Agent-Survey",
-                "stars": 2911,
+                "stars": 2910,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:12:01.064Z"
@@ -1068,7 +1068,7 @@
                 "open_issues": 121,
                 "owner": "BradyFU",
                 "repo": "Awesome-Multimodal-Large-Language-Models",
-                "stars": 18096,
+                "stars": 18097,
                 "topics": [
                   "chain-of-thought",
                   "in-context-learning",
@@ -1099,8 +1099,8 @@
                 "id": 666960664,
                 "language": null,
                 "license": null,
-                "last_commit": "2026-11-11T11:53:50Z",
-                "open_issues": 8,
+                "last_commit": "2026-11-29T09:12:04Z",
+                "open_issues": 7,
                 "owner": "yoloytang",
                 "repo": "Awesome-LLMs-for-Video-Understanding",
                 "stars": 3310,
@@ -1257,7 +1257,7 @@
                 "open_issues": 26,
                 "owner": "codefuse-ai",
                 "repo": "Awesome-Code-LLM",
-                "stars": 3456,
+                "stars": 3455,
                 "topics": [
                   "ai",
                   "awesome",
@@ -1805,7 +1805,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T16:52:24.320Z",
+    "last_updated": "2026-11-29T16:55:55.743Z",
     "original_repository_info": {
       "archived": false,
       "description": "An Awesome Collection for LLM Survey",
