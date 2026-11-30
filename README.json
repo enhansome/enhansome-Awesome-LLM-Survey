@@ -19,7 +19,7 @@
             "open_issues": 30,
             "owner": "RUCAIBox",
             "repo": "LLMSurvey",
-            "stars": 12235,
+            "stars": 12234,
             "topics": [
               "chain-of-thought",
               "chatgpt",
@@ -700,7 +700,7 @@
                 "language": "Jupyter Notebook",
                 "license": "MIT",
                 "last_commit": "2026-11-07T06:22:27Z",
-                "open_issues": 2,
+                "open_issues": 1,
                 "owner": "zjunlp",
                 "repo": "EasyEdit",
                 "stars": 2948,
@@ -808,7 +808,7 @@
                 "open_issues": 36,
                 "owner": "WooooDyy",
                 "repo": "LLM-Agent-Paper-List",
-                "stars": 8267,
+                "stars": 8266,
                 "topics": [
                   "agent",
                   "large-language-models",
@@ -967,7 +967,7 @@
                 "open_issues": 9,
                 "owner": "lmmlzn",
                 "repo": "Awesome-LLMs-Datasets",
-                "stars": 1485,
+                "stars": 1487,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:12:01.064Z"
@@ -1068,7 +1068,7 @@
                 "open_issues": 121,
                 "owner": "BradyFU",
                 "repo": "Awesome-Multimodal-Large-Language-Models",
-                "stars": 18097,
+                "stars": 18098,
                 "topics": [
                   "chain-of-thought",
                   "in-context-learning",
@@ -1103,7 +1103,7 @@
                 "open_issues": 7,
                 "owner": "yoloytang",
                 "repo": "Awesome-LLMs-for-Video-Understanding",
-                "stars": 3310,
+                "stars": 3308,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:12:01.064Z"
@@ -1354,7 +1354,7 @@
                 "open_issues": 1,
                 "owner": "AI-in-Health",
                 "repo": "MedLLMsPracticalGuide",
-                "stars": 2050,
+                "stars": 2049,
                 "topics": [
                   "ai-in-medicine",
                   "clinical-ai",
@@ -1475,7 +1475,7 @@
                 "open_issues": 5,
                 "owner": "CHIANGEL",
                 "repo": "Awesome-LLM-for-RecSys",
-                "stars": 1568,
+                "stars": 1567,
                 "topics": [
                   "awesome",
                   "large-language-models",
@@ -1703,7 +1703,7 @@
                 "open_issues": 1,
                 "owner": "quqxui",
                 "repo": "Awesome-LLM4IE-Papers",
-                "stars": 1063,
+                "stars": 1062,
                 "topics": [
                   "cross-domain-learning",
                   "data-augmentation",
@@ -1805,7 +1805,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T16:55:55.743Z",
+    "last_updated": "2026-11-30T21:25:02.886Z",
     "original_repository_info": {
       "archived": false,
       "description": "An Awesome Collection for LLM Survey",
